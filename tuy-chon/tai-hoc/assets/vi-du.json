@@ -1,0 +1,37 @@
+{
+  "slug": "vi-du",
+  "title": "Bản mẫu: học một chủ đề mới",
+  "page_title": "Tài học · Bản mẫu",
+  "kicker": "Ví dụ minh họa, nội dung chưa kiểm với nguồn",
+  "lead": "Học tới đâu, đánh dấu tới đó. Đây là bản mẫu để xem cách trang hoạt động.",
+  "search_hint": "khái niệm, sản phẩm",
+  "theme": "den-trang",
+  "heading": "serif",
+  "quiz": [
+    { "q": "Mỗi lần test, trang lấy bao nhiêu câu?", "o": ["10 câu", "5 câu", "20 câu", "Toàn bộ ngân hàng"], "e": "Trang lấy ngẫu nhiên 10 câu mỗi lần." },
+    { "q": "Bao nhiêu điểm thì được xếp xanh?", "o": ["Từ 9/10", "Từ 7/10", "Từ 5/10", "Phải 10/10"], "e": "Xanh từ 9/10, vàng 7 đến 8, đỏ dưới 7." },
+    { "q": "Khi nào coi là đã nắm kiến thức?", "o": ["Xanh 5 lần liên tục", "Xanh 1 lần", "Đánh dấu hết các mục", "Làm test 10 lần"], "e": "Mục tiêu là xanh 5 lần liên tục." },
+    { "q": "Câu hỏi mới thêm vào đâu trong ngân hàng?", "o": ["Cuối danh sách", "Đầu danh sách", "Chèn giữa", "Thay câu cũ"], "e": "Nối vào cuối, vì trang nhớ câu từng sai theo vị trí." }
+  ],
+  "sections": [
+    {
+      "id": "tu1",
+      "title": "Từ điển 1: khái niệm nền",
+      "sub": "Mỗi mục một ý, giải thích bằng ví dụ đời thường.",
+      "note": false,
+      "items": [
+        { "id": "t01", "t": "Mục mẫu thứ nhất", "d": "Viết 1 đến 4 câu. Từ viết tắt phải có tên đầy đủ kèm nghĩa tiếng Việt." },
+        { "id": "t02", "t": "Mục mẫu thứ hai", "d": "Mục có nguồn thì thêm link ở trường “l” để người học tự đọc." }
+      ]
+    },
+    {
+      "id": "cau-hoi",
+      "title": "Câu hỏi khó và gợi ý trả lời",
+      "sub": "Người học tự soạn câu trả lời vào ô ghi chú.",
+      "note": true,
+      "items": [
+        { "id": "q01", "t": "Vì sao bạn hợp với việc này?", "d": "Kết luận trước, 2 đến 3 lý do, 1 ví dụ có con số." }
+      ]
+    }
+  ]
+}

@@ -46,7 +46,27 @@ Bạn chỉ trả lời câu hỏi và bấm cho phép. Trước khi cài, bạn
 
 - Thử ngay: [docs/10-viec-dau-tien.md](docs/10-viec-dau-tien.md).
 - Muốn Claude lập kế hoạch và tự kiểm việc kỹ hơn (lối B): [docs/superpowers.md](docs/superpowers.md).
+- Cần học một chủ đề mới: gõ `cài tai-hoc`, xem [docs/tuy-chon.md](docs/tuy-chon.md).
 - Đổi thông tin về bạn: nói với Claude "cập nhật file nền", hoặc tự sửa file.
+
+## Skill tùy chọn
+
+| Skill | Dùng khi | Cài bằng cách gõ |
+|---|---|---|
+| `tai-hoc` | Cần học nhanh một ngành, sản phẩm, chủ đề mới: trang học có nguồn, tiến độ, bài test | `cài tai-hoc` |
+
+Muốn gửi trang học cho người khác qua một đường link thì cần tài khoản Netlify (gói miễn phí). Gõ `tạo tài khoản netlify`, Claude chỉ từng bước. Chi tiết: [docs/tuy-chon.md](docs/tuy-chon.md).
+
+## Đi tiếp: hai bộ nâng cao
+
+Repo này là bậc 1 trong ba bậc.
+
+| Bậc | Là gì |
+|---|---|
+| 2. Claude MKT | Đội trợ lý xây kênh video: kế hoạch, kịch bản, dựng clip, đăng bài, chăm sóc kênh |
+| 3. Claude Agent System | Bộ máy tự động cho doanh nghiệp, kết hợp 9bizclaw |
+
+Hai bộ này không công khai. Dùng thạo bậc 1 rồi, nhắn Zalo Tmark Tài để nhận: 0948 117 755. <!-- LIEN_HE_CONG_KHAI --> Xem [docs/di-tiep.md](docs/di-tiep.md).
 
 ## Thông tin riêng của bạn nằm ở đâu
 

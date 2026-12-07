@@ -18,6 +18,10 @@ Skill đã có sẵn cùng tên trên máy bạn: script bỏ qua, không ghi đ
 
 Skill `lam-web` lần đầu dùng sẽ tải thư viện mẫu thiết kế từ repo gốc của MotionSites trên GitHub (khoảng 20 file chữ và ảnh). Nó chỉ tải khi bạn nhờ làm web.
 
+## Skill tùy chọn
+
+`scripts/cai-tuy-chon.sh tai-hoc` chép thêm một thư mục skill vào `~/.claude/skills/`. Nó chỉ chạy khi bạn gõ "cài tai-hoc". Skill này không tự đưa gì lên mạng; việc đưa trang học lên Netlify chỉ diễn ra khi bạn yêu cầu và dùng tài khoản của chính bạn.
+
 ## Gỡ
 
 ```text

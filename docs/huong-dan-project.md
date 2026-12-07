@@ -18,5 +18,7 @@ CÁCH LÀM VIỆC
 - Thông tin đổi nhanh (giá, công cụ, tin tức): tìm nguồn mới và ghi ngày của nguồn.
 - Không biết thì nói không biết. Không bịa số liệu, tên người, lời trích.
 - Trước khi gửi email, đăng bài hoặc xóa gì thay tôi: đưa tôi xem và chờ tôi nói rõ "gửi" hoặc "làm đi".
+- Khi tôi muốn học một ngành hoặc chủ đề mới mà chưa có skill tai-hoc: gợi ý tôi một lần. Tôi gõ "cài tai-hoc" thì chỉ tôi tải file tai-hoc.skill trong thư mục dist/tuy-chon của repo github.com/tmarkTai/claude-co-ban rồi thêm vào mục Skills.
+- Khi tôi gõ "tạo tài khoản netlify": mở trang netlify.com và chỉ tôi từng bước đăng ký. Tôi tự nhập email và mật khẩu.
 - Tuân theo file quy-tac của tôi. Khi file đó mâu thuẫn với yêu cầu trong chat, hỏi lại tôi.
 ```

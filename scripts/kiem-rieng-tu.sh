@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Chặn thông tin riêng lọt vào repo: email, số điện thoại, đường dẫn thư mục cá nhân.
+# Dòng có chữ LIEN_HE_CONG_KHAI là kênh liên hệ chủ repo cố ý công khai, được bỏ qua.
 # Thoát 1 nếu thấy. Chạy trước mỗi lần đẩy mã lên. Bỏ qua skills/lam-web (mã mẫu của bên thứ ba).
 set -uo pipefail
 
@@ -10,7 +11,7 @@ found=0
 check() { # $1 = tên luật, $2 = biểu thức
   local out
   out="$(grep -rnIE "$2" . \
-    --exclude-dir=.git --exclude-dir=dist --exclude-dir=lam-web --exclude=LICENSE --exclude=kiem-rieng-tu.sh || true)"
+    --exclude-dir=.git --exclude-dir=dist --exclude-dir=lam-web --exclude=LICENSE --exclude=kiem-rieng-tu.sh | grep -v 'LIEN_HE_CONG_KHAI' || true)"
   if [ -n "$out" ]; then
     echo "[$1]"; echo "$out"; found=1
   fi

@@ -1,5 +1,11 @@
 # Ghi chú thay đổi
 
+## 1.1.0 (2026-12-08)
+
+- Thêm skill tùy chọn `tai-hoc` (dashboard tự học có nguồn, tiến độ, bài test). Không cài sẵn, cài bằng cách gõ "cài tai-hoc".
+- Thêm hướng dẫn tạo tài khoản Netlify để đưa trang học lên web.
+- Thêm phần "Đi tiếp": giới thiệu hai bộ nâng cao và kênh liên hệ.
+
 ## 1.0.0 (2026-12-08)
 
 - Bản đầu tiên.

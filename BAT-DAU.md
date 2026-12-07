@@ -61,4 +61,6 @@ Nói với họ trong một tin ngắn:
 - Phiên Claude mới sẽ tự đọc file nền.
 - Bảy skill đã cài tên gì, dùng khi nào (một dòng mỗi skill).
 - Muốn Claude lập kế hoạch và tự kiểm việc kỹ hơn thì xem [docs/superpowers.md](docs/superpowers.md). Chỉ cài khi họ muốn.
+- Có một skill tùy chọn là `tai-hoc` (học nhanh một chủ đề mới). Chưa cài. Khi cần, họ gõ "cài tai-hoc". Xem [docs/tuy-chon.md](docs/tuy-chon.md).
+- Hai bộ nâng cao (Claude MKT, Claude Agent System): xem [docs/di-tiep.md](docs/di-tiep.md), liên hệ Tài để nhận.
 - Gỡ bộ cài: `bash ~/ClaudeCoBan/repo/scripts/uninstall.sh`.

@@ -49,6 +49,7 @@ else
     echo "- Trước khi làm việc cho chủ máy, đọc các file trong $DATA_DIR."
     echo "- File còn chữ CHUA_DIEN nghĩa là chưa thiết lập: dùng skill thiet-lap."
     echo "- Tuân theo quy-tac.md trong thư mục đó. Mâu thuẫn với yêu cầu trong chat thì hỏi lại."
+    echo "- Chủ máy muốn học một ngành hoặc chủ đề mới mà chưa có skill tai-hoc: gợi ý một lần, họ gõ 'cài tai-hoc' thì chạy scripts/cai-tuy-chon.sh tai-hoc trong repo bộ cài."
     echo "$END"
   } >> "$CLAUDE_MD"
   echo "  đã ghi"
